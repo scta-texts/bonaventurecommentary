@@ -1,0 +1,310 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-11T13:57:39Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e70e45c",
+    "generation_method": "hierarchical"
+  },
+  "bb-l2d44dubia": {
+    "summary": "Doubts on the letter of Distinction 44, closing Book II. Doubt I defends the Lombard's restriction of Paul's 'do not resist power' to ordered human power: the devil's power is from God but always misused, so he must be resisted, whereas bad human rulers are not obstinate in evil. Doubt II holds that the higher power prevails over the lower in a single chain of delegation but not between parallel prelates like bishop and archbishop, though the Pope's plenitude of power always prevails over lower prelates. Doubt III admits that the Lombard cites authorities somewhat improperly, defends his merit, and lists the eight positions, two per book, in which the Paris masters do not follow him, among them charity as the Holy Spirit, the separated soul as a person, and Christ as a man in the triduum. An epilogue asks readers' indulgence, warns against pride and envy in inquiry, and prays to Christ for the possession of truth.",
+    "claims": [
+      "Paul's command not to resist power concerns ordered human power, not the devil's.",
+      "The Pope's plenitude of power gives his command precedence over that of lower prelates.",
+      "The Lombard holds eight positions that the Paris masters commonly reject.",
+      "Love of an authority must not prejudice the truth."
+    ],
+    "concepts": [
+      "potestas diaboli",
+      "resistentia",
+      "hierarchia potestatum",
+      "plenitudo potestatis",
+      "articuli in quibus Magister non tenetur",
+      "inquisitio veritatis",
+      "epilogus"
+    ],
+    "_metadata": {
+      "level": "dubia",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d44dubia-Dd1e111",
+        "bb-l2d44dubia-Dd1e135",
+        "bb-l2d44dubia-Dd1e150"
+      ]
+    }
+  },
+  "bb-l2d44dubia-Dd1e111": {
+    "summary": "Doubt I: whether the Lombard evades the question by restricting Paul's 'all power is from God' to secular power, given that the devil's power is also from God. Bonaventure defends the Lombard: human power is ordered and must not be resisted when it commands rightly, but the devil, though his power is from God, always misuses it and must be resisted strongly; bad human rulers, unlike the devil, are not obstinate in evil.",
+    "claims": [
+      "The prohibition on resisting power concerns ordered human power, not the devil's.",
+      "The devil must be resisted because he always uses his God-given power for evil."
+    ],
+    "concepts": [
+      "potestas diaboli",
+      "potestas humana",
+      "resistentia",
+      "obstinatio"
+    ],
+    "_metadata": {
+      "level": "div",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d44dubia-d1e116",
+        "bb-l2d44dubia-d1e125",
+        "bb-l2d44dubia-d1e131"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e116": {
+    "summary": "First doubt on the letter: the Lombard's answer that Paul speaks of secular power seems to evade the question, since the devil's power to harm is also from God and so falls under 'all power is from God'. It is further argued that the devil should not be resisted, from Jeremiah 27:8 (submission to Nebuchadnezzar, read as the devil), and a fortiori from the duty not to resist bad prelates and tyrants, who are the devil's members.",
+    "claims": [],
+    "concepts": [
+      "potestas diaboli",
+      "resistentia",
+      "membra diaboli",
+      "Nabuchodonosor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e111"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e125": {
+    "summary": "Reply: the Lombard rightly restricts Paul's prohibition to human power, which is ordered and often commands in an orderly way, so resisting it, at least when it commands rightly, resists divine ordinance. The devil, out of a perverse will, always moves disorderedly toward evil and against God, so by right order and Paul's command he must be resisted strongly as the worst adversary. His power is from God, but he never uses it for the end for which God gave it; by resisting him we turn his evil to our good.",
+    "claims": [
+      "Paul's prohibition of resisting power concerns human, not diabolical, power.",
+      "Human power must not be resisted at least when it commands in an orderly way.",
+      "The devil's power is from God, but he always misuses it, so he must be resisted.",
+      "Resisting the devil turns his evil into our good."
+    ],
+    "concepts": [
+      "potestas ordinata",
+      "resistentia diabolo",
+      "abusus potestatis",
+      "ordinatio divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e111",
+        "bb-l2d44dubia-d1e116"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e131": {
+    "summary": "Reply to the a fortiori argument: the devil's members do not always move to evil as the devil does, since he is obstinate in evil and the origin of all evil.",
+    "claims": [
+      "Unlike the devil, his human members are not always moved to evil."
+    ],
+    "concepts": [
+      "obstinatio diaboli",
+      "membra diaboli"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e111",
+        "bb-l2d44dubia-d1e116"
+      ]
+    }
+  },
+  "bb-l2d44dubia-Dd1e135": {
+    "summary": "Doubt II: whether a higher power must always be obeyed over a lower. Bonaventure distinguishes powers in a single chain, where the higher prevails (curator, proconsul, emperor), from parallel powers under a third with full power, such as bishop and archbishop under the Pope, where the higher is not generally preferred. The Pope, holding full power over both, is always to be obeyed over lower prelates.",
+    "claims": [
+      "In a single chain of delegated power the higher prevails.",
+      "The Pope's plenitude of power gives his command precedence over any lower prelate's."
+    ],
+    "concepts": [
+      "hierarchia potestatum",
+      "plenitudo potestatis",
+      "Papa",
+      "ordo ecclesiasticus"
+    ],
+    "_metadata": {
+      "level": "div",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d44dubia-d1e140",
+        "bb-l2d44dubia-d1e143"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e140": {
+    "summary": "Second doubt, on Augustine's 'consider the grades of human affairs': the Lombard implies that when a lower power opposes a higher one, the higher must be obeyed. Against this: an archbishop may not lay hands on a bishop's subjects without him, but the bishop may act without the archbishop; and immediate power influences more than mediate. For it, Boethius: whatever a lower power can do, a higher can, but not conversely.",
+    "claims": [],
+    "concepts": [
+      "potestas superior vs inferior",
+      "archiepiscopus et episcopus",
+      "potestas immediata",
+      "Boethius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e135"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e143": {
+    "summary": "Reply distinguishes two relations. When a lower power flows wholly from a higher one to which it is ordered (curator, proconsul, emperor), the higher must be obeyed rather than the lower. When both flow from a third power that has full power over each and one presupposes the other in determinate cases (bishop and archbishop under the Pope), one need not generally obey the higher rather than the lower, since one is the immediate and the other a mediate prelate. With respect to the Pope, who has full power over both and is not merely a mediate prelate, the rule holds: the subject must stand by the Pope's command rather than a lower prelate's. Augustine speaks of this case.",
+    "claims": [
+      "Where lower power derives wholly from higher power, the higher must be obeyed over the lower.",
+      "Between bishop and archbishop, both deriving from the Pope, the higher is not generally to be preferred.",
+      "The Pope has full power over all prelates, and his command prevails over that of any lower prelate."
+    ],
+    "concepts": [
+      "hierarchia potestatum",
+      "plenitudo potestatis",
+      "Papa",
+      "praelatus immediatus vs mediatus",
+      "obedientia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e135",
+        "bb-l2d44dubia-d1e140"
+      ]
+    }
+  },
+  "bb-l2d44dubia-Dd1e150": {
+    "summary": "Doubt III and epilogue. The Lombard cites authorities on ruling and punishment in a question about the power of sinning, somewhat improperly; Bonaventure excuses him, defending his merit while listing the eight positions (two per book) in which the Paris masters commonly do not follow him. He then closes Book II with an epilogue asking readers' indulgence, warning against pride and envy in disputation, and praying to Christ, the truth, for tireless seeking and secure possession of truth.",
+    "claims": [
+      "The Lombard deserves gratitude despite holding eight positions not commonly followed at Paris.",
+      "Love of a human authority must not prejudice the truth.",
+      "Pride and envy in disputation close off access to truth."
+    ],
+    "concepts": [
+      "auctoritas Magistri",
+      "articuli in quibus Magister non tenetur",
+      "doctores Parisienses",
+      "inquisitio veritatis",
+      "humilitas"
+    ],
+    "_metadata": {
+      "level": "div",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d44dubia-d1e155",
+        "bb-l2d44dubia-d1e161",
+        "bb-l2d44dubia-d1e170",
+        "bb-l2d44dubia-d1e173",
+        "bb-l2d44dubia-d1e180"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e155": {
+    "summary": "Third doubt: in a question about the power of sinning, the Lombard seems to cite authorities that actually concern the power of ruling and of inflicting the evil of punishment.",
+    "claims": [],
+    "concepts": [
+      "usus auctoritatum",
+      "potestas peccandi",
+      "malum poenae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e150"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e161": {
+    "summary": "Reply: the authorities can be applied only by consequence, and the Lombard cites them somewhat improperly. Yet it is no wonder that among so many good sayings he said something less complete, and he should not be insulted for it; by his labor he merits readers' prayers and thanks rather than reproach, though in some places, especially eight, he departed from common opinion and held the less probable view.",
+    "claims": [
+      "The Lombard's authorities here are somewhat improperly applied.",
+      "The Lombard deserves gratitude rather than reproach despite occasional errors.",
+      "In eight places the Lombard holds the less probable view against common opinion."
+    ],
+    "concepts": [
+      "auctoritas Magistri",
+      "reverentia",
+      "opiniones communes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e150",
+        "bb-l2d44dubia-d1e155"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e170": {
+    "summary": "Lists the eight positions, two per book, in which the Lombard departs from common opinion: Book I, that charity is the uncreated Holy Spirit (d. 17), and that 'triune' and 'trinity' signify only privation, not anything positive (d. 24); Book II, that in the blessed angels reward preceded merit for the substantial reward (dd. 5, 11), and that nothing from food passes into the truth of human nature; Book III, that the separated soul is a person (d. 5), and that Christ was a man during the triduum (d. 22); Book IV, that John's baptism with imposition of hands was equivalent to Christ's (d. 2), and that God could give a creature the power of baptizing interiorly and even of creating as a minister (d. 5).",
+    "claims": [
+      "The Lombard's identification of charity with the Holy Spirit is not commonly held.",
+      "The Lombard's claims that the separated soul is a person and that Christ was a man in the triduum are not commonly held.",
+      "The Lombard's claim that God could communicate the power of creating to a creature is not commonly held."
+    ],
+    "concepts": [
+      "articuli in quibus Magister non tenetur",
+      "caritas increata",
+      "anima separata",
+      "homo in triduo",
+      "baptismus Ioannis",
+      "potestas creandi",
+      "veritas humanae naturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e150",
+        "bb-l2d44dubia-d1e161"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e173": {
+    "summary": "States that the Paris doctors commonly do not follow the Lombard in these eight positions, and that Bonaventure does not believe he should be upheld in all of them, lest love of a man prejudice the truth; each is or will be treated in its place.",
+    "claims": [
+      "The Paris masters commonly reject the Lombard's eight singular positions.",
+      "Love of an authority must not prejudice the truth."
+    ],
+    "concepts": [
+      "doctores Parisienses",
+      "amor veritatis",
+      "auctoritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e150",
+        "bb-l2d44dubia-d1e170"
+      ]
+    }
+  },
+  "bb-l2d44dubia-d1e180": {
+    "summary": "Epilogue to the commentary on Books I and II (looking ahead to III and IV). Bonaventure invites those who think otherwise, perhaps better, to do so without envy; asks readers to thank God for anything worthwhile and to forgive what is false, doubtful or obscure, insisting that he sought to say what is true, clear and common. He warns against clinging so much to one's own words that one despises another's and, through pride and envy, shuts oneself off from the truth, like those 'ever learning and never arriving at the truth'. He closes with a prayer to Christ, the way, truth and life, for the grace to seek truth tirelessly, find it infallibly and hold it inseparably, and a doxology recalling that God made man upright, though man entangled himself in endless questions.",
+    "claims": [
+      "Bonaventure aimed to say what is true, clear and commonly held.",
+      "Attachment to one's own opinion, through pride and envy, closes off access to truth.",
+      "Truth is to be sought, found and held through Christ, who is the truth."
+    ],
+    "concepts": [
+      "humilitas auctoris",
+      "inquisitio veritatis",
+      "livor et tumor",
+      "Christus veritas",
+      "epilogus",
+      "doxologia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dubia-Dd1e150",
+        "bb-l2d44dubia-d1e173"
+      ]
+    }
+  }
+}

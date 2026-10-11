@@ -1,0 +1,84 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-11T14:06:34Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e70e45c",
+    "generation_method": "hierarchical"
+  },
+  "bb-d1e21385": {
+    "summary": "Divisio textus for Book III, Distinction 24. After faith's essence in d. 23, the Lombard treats its object, asking whether faith concerns only what exceeds our knowledge. The text divides by the two kinds of human knowledge: whether faith concerns what sense perceives (with a determination, a summary, and the example of Peter's faith in the passion), and whether it concerns what intellect knows (with a determination, Augustine's confirmation, and a division of credibles, some believed without being understood).",
+    "claims": [
+      "Distinction 24 treats the object of faith in relation to sense and intellectual knowledge."
+    ],
+    "concepts": [
+      "divisio textus",
+      "obiectum fidei",
+      "fides et visio",
+      "fides et intellectus",
+      "credibilia"
+    ],
+    "_metadata": {
+      "level": "divisio-textus",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d1e21385-d1e122",
+        "bb-d1e21385-d1e131",
+        "bb-d1e21385-d1e134"
+      ]
+    }
+  },
+  "bb-d1e21385-d1e122": {
+    "summary": "Situates Distinction 24: having treated faith's essence, the Lombard now treats its object or matter, asking whether faith concerns only what exceeds our knowledge or also what falls under it. Since our knowledge is sensitive and intellective, the text divides into whether faith concerns what is perceived by sense and whether it concerns what is known by intellect.",
+    "claims": [
+      "Distinction 24 treats the object or matter of faith.",
+      "The question is whether faith concerns objects of sense and of intellectual knowledge."
+    ],
+    "concepts": [
+      "obiectum fidei",
+      "cognitio sensitiva",
+      "cognitio intellectiva",
+      "divisio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d1e21385"
+      ]
+    }
+  },
+  "bb-d1e21385-d1e131": {
+    "summary": "Divides the first part into three: the principal question with its determination, a summary removing an incidental doubt, and a specific example, whether Peter had faith in the passion.",
+    "claims": [],
+    "concepts": [
+      "fides de visis",
+      "Petrus",
+      "fides passionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d1e21385-d1e122"
+      ]
+    }
+  },
+  "bb-d1e21385-d1e134": {
+    "summary": "Divides the second part into three: the question and determination, confirmation by Augustine, and a resulting division of credibles, some believed without being understood.",
+    "claims": [],
+    "concepts": [
+      "credibilia",
+      "intellectus",
+      "auctoritas Augustini"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d1e21385-d1e122"
+      ]
+    }
+  }
+}

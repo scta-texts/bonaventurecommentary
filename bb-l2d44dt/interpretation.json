@@ -1,0 +1,70 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-11T13:52:13Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e70e45c",
+    "generation_method": "hierarchical"
+  },
+  "bb-l2d44dt": {
+    "summary": "Divisio textus for Distinction 44. Bonaventure situates the distinction as the closing section of Book II, which turns from the origin of sin in the will to the origin of the power of sinning, and divides the Lombard's text into four parts: whether that power is from God, the patristic case that all power is from God, whether one must always obey power or may sometimes resist, and the transition to Book III. He notes that he has deliberately avoided overly fine subdivisions.",
+    "claims": [
+      "Distinction 44 treats the source of the power of sinning and, consequently, the obligation to obey or resist power.",
+      "The Lombard's text divides into four parts, the last a transition to Book III."
+    ],
+    "concepts": [
+      "divisio textus",
+      "potentia peccandi",
+      "potestas",
+      "obedientia"
+    ],
+    "_metadata": {
+      "level": "divisio-textus",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d44dt-d1e111",
+        "bb-l2d44dt-d1e117"
+      ]
+    }
+  },
+  "bb-l2d44dt-d1e111": {
+    "summary": "Locates Distinction 44 within the Lombard's treatment of sin: having shown how sin arises from the will in general and in particular, the Master now asks where the power of sinning itself comes from, a topic that runs to the end of Book II.",
+    "claims": [
+      "The final part of Book II treats the origin of the power of sinning, as distinct from the origin of sin in the will."
+    ],
+    "concepts": [
+      "potentia peccandi",
+      "origo peccati",
+      "voluntas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dt"
+      ]
+    }
+  },
+  "bb-l2d44dt-d1e117": {
+    "summary": "Divides the Lombard's text into four parts: the opinion that the power of sinning is not from God; the patristic proof that all power is from God; the derived question whether any power may be resisted (answered: sometimes obey, sometimes resist); and the transition to Book III. Bonaventure adds a methodological aside that he has generally omitted such minute subdivisions because they serve curiosity more than utility.",
+    "claims": [
+      "The Lombard's text divides into four parts: the source of the power of sinning, the divine origin of all power, whether power may be resisted, and the transition to Book III.",
+      "Excessively minute textual divisions have more curiosity than utility."
+    ],
+    "concepts": [
+      "divisio textus",
+      "potestas",
+      "obedientia",
+      "resistentia",
+      "method of commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d44dt"
+      ]
+    }
+  }
+}
