@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-11T14:08:46Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "e70e45c",
+    "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
     "generation_method": "hierarchical"
   },
   "bb-d1e21618": {
@@ -27,7 +28,7 @@
       "Cornelius"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-d1e21618-d1e125",
@@ -65,7 +66,7 @@
       "Cornelius"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-d1e21618-d1e133",
@@ -257,7 +258,7 @@
       "Nominales"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-d1e21618-d1e194",
@@ -341,7 +342,7 @@
       "fides implicita"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-d1e21618-d1e210",

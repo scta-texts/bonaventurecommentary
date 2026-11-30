@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-11T13:54:49Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "e70e45c",
+    "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
     "generation_method": "hierarchical"
   },
   "bb-l2d44a2q1": {
@@ -27,7 +28,7 @@
       "usurpatio"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-l2d44a2q1-d1e114",
@@ -62,7 +63,7 @@
       "depositio"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-l2d44a2q1-d1e122",
@@ -252,7 +253,7 @@
       "voluntas permissiva"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-l2d44a2q1-d1e171",
@@ -321,7 +322,7 @@
       "usurpatio"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-l2d44a2q1-d1e190",
