@@ -1,0 +1,452 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:17Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-d4e15640.xml"
+  },
+  "bb-d4e15640": {
+    "summary": "Four doubts on the Lombard's text. They settle what a priest conscious of sin, irregularity or doubtful ordination should do; rank the faults of unworthy celebrants, with simulation the worst; derive the name of the Mass from the sending of Christ to us and of the sacrifice to God; and define the heretic by stubborn adherence to error rather than by error alone.",
+    "claims": [
+      "Contrition with the purpose of confessing suffices for a priest who must celebrate and has no confessor.",
+      "Feigning Mass is graver than celebrating unworthily.",
+      "Christ is the invisible priest who consecrates in every Mass.",
+      "A heretic is one who stubbornly prefers and defends error against Catholic truth."
+    ],
+    "concepts": [
+      "unworthy minister",
+      "simulated Mass",
+      "name of the Mass",
+      "Christ as priest",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15640-Dd1e111",
+        "bb-d4e15640-Dd1e145",
+        "bb-d4e15640-Dd1e185",
+        "bb-d4e15640-Dd1e212"
+      ]
+    }
+  },
+  "bb-d4e15640-Dd1e111": {
+    "summary": "Asks what a priest aware of mortal sin should do. If free, he should not celebrate without contrition and confession; if bound to celebrate without a confessor, or already at the altar, contrition with the purpose of confessing suffices. Irregularity and doubtful ordination are harder, and call for laying the thought aside or stopping before the consecration.",
+    "claims": [
+      "Contrition with the purpose of confessing suffices when celebration is obligatory or already begun.",
+      "Irregularity is not removed by contrition."
+    ],
+    "concepts": [
+      "mortal sin",
+      "contrition",
+      "confession",
+      "irregularity",
+      "scandal"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15640-d1e116",
+        "bb-d4e15640-d1e122",
+        "bb-d4e15640-d1e125",
+        "bb-d4e15640-d1e128",
+        "bb-d4e15640-d1e132",
+        "bb-d4e15640-d1e135",
+        "bb-d4e15640-d1e138",
+        "bb-d4e15640-d1e141"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e116": {
+    "summary": "Raises a doubt on Augustine's saying that a good priest accomplishes nothing more and a bad one nothing less: it seems to follow that the bad priest, performing the Mass equally, sins no more than the good one.",
+    "claims": [],
+    "concepts": [
+      "unworthy minister",
+      "sin in celebrating",
+      "equality of priests"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15640-d1e122": {
+    "summary": "Asks two cases of conscience: what a priest should do who knows himself to be in sin but must celebrate for his parish, since he sins if he omits it and acts against conscience if he does it; and whether a priest not bound to celebrate should stop if remorse for a mortal sin comes to him once vested.",
+    "claims": [],
+    "concepts": [
+      "perplexed conscience",
+      "parish duty",
+      "mortal sin",
+      "celebration of Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e116"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e125": {
+    "summary": "Reply for the priest not bound to celebrate: he should not approach unless contrite and, if the sin is mortal, also confessed. If he remembers a mortal sin during Mass he should confess if a priest is at hand and there is time, before the canon. Otherwise some advise stopping unless this would scandalize the people, but Bonaventure holds that with contrition and the purpose of confessing he can finish without sin.",
+    "claims": [
+      "A priest not bound to celebrate should not do so in mortal sin without contrition and confession.",
+      "A priest who remembers a mortal sin during Mass can finish it without sin if contrite and resolved to confess."
+    ],
+    "concepts": [
+      "contrition",
+      "confession",
+      "mortal sin",
+      "scandal",
+      "celebration of Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e122"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e128": {
+    "summary": "Reply for the priest who must celebrate and has no confessor: contrition with the purpose of confessing suffices, if he approaches with shame and reverence. Without this preparation he sins by omission, and further by simony if a secret simoniac, by scandal if a manifest one, and by transgression if banned by the Church. These are one sin with aggravating circumstances attached.",
+    "claims": [
+      "For a priest bound to celebrate who has no confessor, contrition with the purpose of confessing suffices.",
+      "The unprepared celebrant's several faults are one sin with aggravating circumstances."
+    ],
+    "concepts": [
+      "contrition",
+      "sin of omission",
+      "aggravating circumstances",
+      "simony",
+      "scandal"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e122"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e132": {
+    "summary": "Raises the harder case of a priest struck during Mass by the thought that he is irregular, for which neither contrition nor confession is a remedy.",
+    "claims": [],
+    "concepts": [
+      "irregularity",
+      "conscience",
+      "celebration of Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15640-d1e135": {
+    "summary": "First answer on irregularity, given as that of some: since it is removed only by dispensation and one may not act against the truth of life or a precept because of scandal, he must either lay aside the thought or leave the Mass. This applies before the consecration, and above all before the canon.",
+    "claims": [
+      "Irregularity is removed only by dispensation, not by contrition."
+    ],
+    "concepts": [
+      "irregularity",
+      "dispensation",
+      "scandal",
+      "truth of life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e132"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e138": {
+    "summary": "Second answer on irregularity, given as that of others: the ban does not reach one who began unaware of it. Out of reverence for the sacrament and to avoid scandal, if he grieves and would gladly do what he can, God dispenses him for that occasion.",
+    "claims": [],
+    "concepts": [
+      "irregularity",
+      "divine dispensation",
+      "reverence",
+      "scandal"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e132"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e141": {
+    "summary": "On a priest who begins to think that he is not ordained: before the consecration he must either lay aside the thought or leave the Mass, feigning illness. The sound advice is to prepare carefully beforehand and during Mass to think of the sacrament and not of oneself.",
+    "claims": [
+      "A celebrant who thinks himself unordained must lay the thought aside or stop before the consecration.",
+      "A priest should prepare beforehand and during Mass attend to the sacrament, not to himself."
+    ],
+    "concepts": [
+      "doubtful ordination",
+      "conscience",
+      "preparation for Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e132"
+      ]
+    }
+  },
+  "bb-d4e15640-Dd1e145": {
+    "summary": "Compares the sins of unworthy celebrants: feigning Mass is worst, then confecting without receiving, then receiving only in part, and least celebrating the whole rite unworthily, because breaking the Church's rite adds insult to irreverence.",
+    "claims": [
+      "Feigning Mass is graver than celebrating unworthily.",
+      "The celebrant must receive the whole sacrament."
+    ],
+    "concepts": [
+      "simulated Mass",
+      "priest's communion",
+      "rite of the Church",
+      "irreverence"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15640-d1e150",
+        "bb-d4e15640-d1e153",
+        "bb-d4e15640-d1e156"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e150": {
+    "summary": "Second doubt: asks who sins more, the bad priest who confects without receiving or the one who does both; the one who out of fear does nothing or the one who confects; and similarly of one who receives the body only and not the blood. It first seems that the one who does more is the more irreverent.",
+    "claims": [],
+    "concepts": [
+      "unworthy minister",
+      "priest's communion",
+      "irreverence",
+      "communion under both kinds"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15640-d1e153": {
+    "summary": "Reply: ranks the faults of unworthy celebrants. To feign celebrating is worst, then to confect without receiving, then to confect and receive only in part, and least to confect and receive the whole.",
+    "claims": [
+      "To feign celebrating is graver than to celebrate unworthily.",
+      "To confect without receiving is graver than to confect and receive."
+    ],
+    "concepts": [
+      "simulated Mass",
+      "priest's communion",
+      "gravity of sins",
+      "unworthy minister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e150"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e156": {
+    "summary": "Gives the reason: the unworthy priest who keeps the Church's rite is only irreverent, but one who also breaks the rite insults the sacrament by leaving it incomplete. Canons support this: a decretal judges simulation worse, since it mocks God and deceives the people; a council of Toledo suspends for a year priests who do not communicate; and Gelasius requires the sacrament to be received whole.",
+    "claims": [
+      "Breaking the rite adds insult to the irreverence of unworthiness.",
+      "The celebrant must receive, and under both kinds."
+    ],
+    "concepts": [
+      "simulated Mass",
+      "rite of the Church",
+      "priest's communion",
+      "communion under both kinds",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e153"
+      ]
+    }
+  },
+  "bb-d4e15640-Dd1e185": {
+    "summary": "Explains the name 'Mass' by the sending of Christ, invisible priest and victim, from the Father to us and from us to the Father, and the three formulas of dismissal by Masses in honour of the saints, for the living and for the dead.",
+    "claims": [
+      "Christ is the invisible priest who consecrates in every Mass.",
+      "Every Mass concerns the whole mystical body, though it may be appropriated to saints, living or dead."
+    ],
+    "concepts": [
+      "name of the Mass",
+      "Christ as priest",
+      "sacrifice",
+      "dismissal",
+      "mystical body"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15640-d1e190",
+        "bb-d4e15640-d1e202",
+        "bb-d4e15640-d1e208"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e190": {
+    "summary": "Third doubt, on Augustine's explanation of the word 'missa': why the Mass is so called, whether a victim is sent in every sacrifice, why 'Ite, Missa est' is not said at every Mass, and how a heavenly messenger can come to consecrate the Lord's body when that act is wholly beyond an angel's nature.",
+    "claims": [],
+    "concepts": [
+      "name of the Mass",
+      "dismissal",
+      "angels",
+      "consecration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15640-d1e202": {
+    "summary": "Reply: the Mass is named from the sending of a heavenly envoy, whom Innocent identifies as the Angel of great counsel, Christ, the invisible priest who consecrates wherever the sacrament is confected. It is also the sending of the sacrifice to God through him, with great angels assisting. Hugh adds a double sending of the victim: from the Father to us by the incarnation and from us to the Father by the passion, and likewise in the sacrament by sanctification and by oblation, in which Christ intercedes for us.",
+    "claims": [
+      "Christ is the invisible priest who consecrates in every Mass.",
+      "The Mass is so called from the sending of Christ to us and of the sacrifice to God.",
+      "In the oblation Christ is sent from us to the Father to intercede for us."
+    ],
+    "concepts": [
+      "name of the Mass",
+      "Christ as priest",
+      "sacrifice",
+      "oblation",
+      "intercession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e190"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e208": {
+    "summary": "Explains the three endings of the Mass. Every Mass concerns the whole mystical body, but Masses are appropriated in three ways: in honour of the saints, already safe, 'Ite, Missa est' invites the people to hasten to that rest; for the salvation of the living, who are not certain of it, 'Benedicamus Domino' urges constant care lest the Mass's efficacy fade in us through sloth; for the dead, 'Requiescant in pace'.",
+    "claims": [
+      "Every Mass concerns the whole mystical body of Christ.",
+      "The efficacy of the Mass can fade in the living through their own sloth.",
+      "Masses are appropriated to the honour of the saints, the salvation of the living or the rest of the dead."
+    ],
+    "concepts": [
+      "dismissal",
+      "mystical body",
+      "Masses for the dead",
+      "efficacy of the Mass",
+      "uncertainty of salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e190"
+      ]
+    }
+  },
+  "bb-d4e15640-Dd1e212": {
+    "summary": "Defines heresy as the stubborn choice of a false opinion against Catholic truth, so that one who errs but is ready to be corrected is no heretic, and distinguishes it from schism, sect and superstition.",
+    "claims": [
+      "Obstinacy, not error alone, makes the heretic.",
+      "Heresy is against faith, schism against charity."
+    ],
+    "concepts": [
+      "heresy",
+      "obstinacy",
+      "schism",
+      "sect",
+      "superstition"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15640-d1e217",
+        "bb-d4e15640-d1e226",
+        "bb-d4e15640-d1e251"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e217": {
+    "summary": "Fourth doubt: what makes someone a heretic. It cannot be error alone, since Augustine says that he can err but cannot be a heretic, nor division from the communion of the faithful, or every excommunicate and schismatic would be one. It is also asked how heresy, sect and superstition differ.",
+    "claims": [],
+    "concepts": [
+      "heresy",
+      "error",
+      "schism",
+      "sect",
+      "superstition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15640-d1e226": {
+    "summary": "Reply: with Isidore, 'heretic' comes from the Greek for choice. The heretic takes up a false opinion not from God's gift but on his own authority and by his own sense, whereas every truth is from the Holy Spirit, whoever says it. Holding something false is not yet such choice; one must prefer it, believe it stubbornly and be ready to defend it, whether one's own invention or another's. A heretic is thus one who, from ignorance or contempt of divine law, stubbornly invents an error or follows another's and would rather oppose Catholic truth than submit to it. Augustine agrees: those ready to be corrected are not heretics.",
+    "claims": [
+      "Error alone does not make a heretic; stubborn preference and defence of the error does.",
+      "Those who hold a false opinion without obstinacy and are ready to be corrected are not heretics.",
+      "Every truth is from the Holy Spirit, whoever says it."
+    ],
+    "concepts": [
+      "heresy",
+      "obstinacy",
+      "choice",
+      "readiness to be corrected",
+      "Holy Spirit and truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e217"
+      ]
+    }
+  },
+  "bb-d4e15640-d1e251": {
+    "summary": "Distinguishes heresy from schism, the one being against faith, the other against morals or the bond of charity, and explains heresy, sect and superstition as aspects of one opinion against faith: superstition as invented, heresy as adhered to, sect as defended, with alternative explanations from their opposites and etymologies. In faith the intellect is taken captive, in error it is puffed up and raised.",
+    "claims": [
+      "Heresy is against faith, schism against the bond of charity.",
+      "Heresy, sect and superstition name one false opinion from different aspects.",
+      "In faith the intellect is taken captive, in error it is puffed up."
+    ],
+    "concepts": [
+      "heresy",
+      "schism",
+      "sect",
+      "superstition",
+      "captivity of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15640-d1e217",
+        "bb-d4e15640-d1e226"
+      ]
+    }
+  }
+}

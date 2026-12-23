@@ -1,0 +1,71 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:17Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-d4e15010.xml"
+  },
+  "bb-d4e15010": {
+    "summary": "Divides the Lombard's distinction into the power of confecting, the reception of the sacrament and an incidental account of heresy, and separates what confecting licitly requires (goodness) from what confecting at all requires (order and intention).",
+    "claims": [
+      "Order and intention, but not goodness, are necessary simply for confecting the Eucharist.",
+      "The distinction concerns first the power of confecting and second the reception."
+    ],
+    "concepts": [
+      "division of the text",
+      "power of confecting",
+      "order",
+      "intention",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "division of the text",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15010-d1e111",
+        "bb-d4e15010-d1e120"
+      ]
+    }
+  },
+  "bb-d4e15010-d1e111": {
+    "summary": "Situates the distinction: after the confecting of the Eucharist the Master turns to the power of confecting it. The text falls into three parts: who can confect, who can receive (only human beings, not brute animals), and, incidentally, what makes someone a heretic.",
+    "claims": [
+      "Distinction 13 treats who can confect the Eucharist, who can receive it and, incidentally, what makes a heretic."
+    ],
+    "concepts": [
+      "division of the text",
+      "power of confecting",
+      "reception of the Eucharist",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15010-d1e120": {
+    "summary": "Subdivides the first part into what is needed to confect licitly and what is needed simply, namely intention and order. A priest needs at least probable goodness so as not to sin in confecting, but lack of goodness, unlike lack of order or intention, does not prevent the sacrament.",
+    "claims": [
+      "Order and intention are necessary simply for confecting the Eucharist.",
+      "The priest's goodness is needed to confect without sin, not to confect."
+    ],
+    "concepts": [
+      "order",
+      "intention",
+      "goodness of the minister",
+      "validity and liceity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15010-d1e111"
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:17Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-d4e15427.xml"
+  },
+  "bb-d4e15427": {
+    "summary": "Introduces the article on the recipient of the Eucharist and its two questions, on the mouse and on the human stomach.",
+    "claims": [],
+    "concepts": [
+      "reception of the Eucharist",
+      "body of Christ",
+      "mouse",
+      "stomach"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15427-d1e114"
+      ]
+    }
+  },
+  "bb-d4e15427-d1e114": {
+    "summary": "Introduces the second article, on the recipient, with two questions: whether the body of Christ passes into the belly of a mouse and whether it descends into the belly of a human being.",
+    "claims": [],
+    "concepts": [
+      "reception of the Eucharist",
+      "body of Christ",
+      "mouse"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

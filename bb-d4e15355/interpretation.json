@@ -1,0 +1,273 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T09:15:17Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-d4e15355.xml"
+  },
+  "bb-d4e15355": {
+    "summary": "Asks whether a good priest's Mass is better than a bad priest's. All Masses are equal in substance, the confecting of Christ's body and blood, but a good priest's is worth more in its prayers and in the devotion it arouses. The canons forbid the Masses of heretics, schismatics, simoniacs and notorious fornicators as penalty, correction and deterrent, since their sins directly contradict the sacrament.",
+    "claims": [
+      "All Masses are equal in what is substantial.",
+      "A good priest's Mass is worth more in its prayers and devotion.",
+      "The Church bans the Masses of four kinds of sinner whose sins directly oppose the Eucharist."
+    ],
+    "concepts": [
+      "value of the Mass",
+      "fruit of the Mass",
+      "devotion",
+      "prohibited Masses",
+      "goodness of the minister"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15355-d1e114",
+        "bb-d4e15355-Dd1e117",
+        "bb-d4e15355-Dd1e157"
+      ]
+    }
+  },
+  "bb-d4e15355-d1e114": {
+    "summary": "States the question whether a good priest's Mass is better than a bad priest's.",
+    "claims": [],
+    "concepts": [
+      "value of the Mass",
+      "goodness of the minister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-Dd1e117": {
+    "summary": "Four arguments for the equality of all Masses, from Augustine, Baptism, the unchanging goodness of Christ's body and the danger of hoping in man, and three for the superiority of the good priest's, from the prayers God accepts, its greater fruit and the canonical bans, with two further questions on those bans.",
+    "claims": [],
+    "concepts": [
+      "value of the Mass",
+      "fruit of the Mass",
+      "divine acceptance",
+      "prohibited Masses"
+    ],
+    "_metadata": {
+      "level": "principal arguments",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15355-d1e122",
+        "bb-d4e15355-d1e131",
+        "bb-d4e15355-d1e134",
+        "bb-d4e15355-d1e137",
+        "bb-d4e15355-d1e141",
+        "bb-d4e15355-d1e147",
+        "bb-d4e15355-d1e150",
+        "bb-d4e15355-d1e153"
+      ]
+    }
+  },
+  "bb-d4e15355-d1e122": {
+    "summary": "First argument that it is not: Augustine says that in the mystery of the Lord's body and blood a good priest accomplishes nothing more and a bad one nothing less.",
+    "claims": [],
+    "concepts": [
+      "value of the Mass",
+      "equality of priests"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e131": {
+    "summary": "Second argument: no one baptizes better than another, since no minister has been given the power of excellence, so no one confects better either.",
+    "claims": [],
+    "concepts": [
+      "power of excellence",
+      "Baptism",
+      "equality of priests"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e134": {
+    "summary": "Third argument: what cannot grow or lessen in goodness is not made better by a good man or worse by a bad one, and Christ's body is such.",
+    "claims": [],
+    "concepts": [
+      "body of Christ",
+      "goodness",
+      "value of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e137": {
+    "summary": "Fourth argument: if one man's Mass were better than another's, hope could be placed in man, which is unfitting.",
+    "claims": [],
+    "concepts": [
+      "hope in man",
+      "value of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e141": {
+    "summary": "First argument to the contrary: more goods are better than fewer. In a bad priest's Mass God accepts only the body of Christ, in a good priest's also all his prayers and devotions.",
+    "claims": [],
+    "concepts": [
+      "divine acceptance",
+      "prayer",
+      "devotion",
+      "value of the Mass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e147": {
+    "summary": "Second argument to the contrary: the more fruitful is better, and a good priest's Mass is more fruitful, being better heard by God and moving people more to devotion.",
+    "claims": [],
+    "concepts": [
+      "fruit of the Mass",
+      "devotion",
+      "answered prayer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e150": {
+    "summary": "Third argument to the contrary: if the Masses were equally good, the canons would be wrong to forbid hearing the Mass of heretics, schismatics, simoniacs and notorious fornicators.",
+    "claims": [],
+    "concepts": [
+      "canon law",
+      "prohibited Masses",
+      "simony",
+      "notorious fornicators"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-d4e15355-d1e153": {
+    "summary": "Adds two questions: why the Masses of these in particular are forbidden, and who counts as a notorious fornicator.",
+    "claims": [],
+    "concepts": [
+      "prohibited Masses",
+      "notorious fornicators"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15355-d1e150"
+      ]
+    }
+  },
+  "bb-d4e15355-Dd1e157": {
+    "summary": "Distinguishes the substance of the Mass, equal in all, from its surrounding prayers and devotion, in which the good priest's is worth more. It then explains the canonical bans by their three purposes and by the opposition of four sins to the sacrament, and defines notoriety.",
+    "claims": [
+      "Masses are equal in substance and unequal in accompanying prayer and devotion.",
+      "The banned sins each contradict an aspect of the Eucharist."
+    ],
+    "concepts": [
+      "substance of the Mass",
+      "devotion",
+      "prohibited Masses",
+      "notoriety",
+      "simony"
+    ],
+    "_metadata": {
+      "level": "reply",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15355-d1e165",
+        "bb-d4e15355-d1e168",
+        "bb-d4e15355-d1e171"
+      ]
+    }
+  },
+  "bb-d4e15355-d1e165": {
+    "summary": "Bonaventure's answer: in what is substantial in the Mass, the confecting of the Lord's body and blood, all Masses are equal, since all do one and the same thing. In what surrounds it, petitions, prayers, devout manner and feeling, a good priest's Mass is worth more because it arouses more devotion. One does well to prefer the more devout priest's Mass, provided one does not think him superior to a sinner in what is substantial.",
+    "claims": [
+      "As to the confecting of Christ's body and blood all Masses are equal.",
+      "As to prayers and devotion a good priest's Mass is worth more.",
+      "It is good to prefer a devout priest's Mass, but a dangerous error to think it superior in substance."
+    ],
+    "concepts": [
+      "value of the Mass",
+      "substance of the Mass",
+      "prayer",
+      "devotion",
+      "goodness of the minister"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15355-d1e122",
+        "bb-d4e15355-d1e141"
+      ]
+    }
+  },
+  "bb-d4e15355-d1e168": {
+    "summary": "Gives three reasons why the Masses of some priests may not be heard: as punishment for their sin, to shame them back to grace, and to keep others from imitating them. The ban is thus a work of justice, mercy and providence.",
+    "claims": [
+      "The ban on hearing certain priests' Masses is a work of justice, mercy and providence."
+    ],
+    "concepts": [
+      "prohibited Masses",
+      "punishment",
+      "correction of sinners",
+      "scandal"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15355-d1e153"
+      ]
+    }
+  },
+  "bb-d4e15355-d1e171": {
+    "summary": "Explains why four kinds of sinner are singled out: each directly contradicts this sacrament, the heretic as it is a mystery of faith, the schismatic as a bond of charity, the simoniac as a vessel of grace, the notorious fornicator as it raises man to a spiritual state. Notoriety means legal conviction, confession in court or undeniable evidence of the deed, not suspicion. All such priests sin in confecting, and so do those who hear them without necessity, against the Church's statutes.",
+    "claims": [
+      "Heretics, schismatics, simoniacs and notorious fornicators are excluded because their sins directly oppose what the Eucharist is.",
+      "Notoriety requires conviction, confession in court or undeniable evidence, not mere suspicion.",
+      "Those who hear the Masses of such priests without necessity sin."
+    ],
+    "concepts": [
+      "heresy",
+      "schism",
+      "simony",
+      "notorious fornicators",
+      "prohibited Masses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-d4e15355-d1e153"
+      ]
+    }
+  }
+}

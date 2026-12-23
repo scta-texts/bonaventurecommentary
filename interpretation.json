@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
     "generation_method": "hierarchical",
-    "scope": "Ancestor levels above the item for Book II Distinctions 2 and 44 and Book III Distinctions 23-25 (including their parts and articles), together with partial Book II, Book III and whole-work entries built from them.",
+    "scope": "Ancestor levels above the item for Book II Distinctions 2 and 44, Book III Distinctions 23-25 (including their parts and articles) and Book IV Distinction 13, together with partial entries for Books II, III and IV and the whole work built from them.",
     "source_structure": "/scta-projectfiles/bb-projectdata.xml",
     "structure_commit": "bfc06dfd0afe8ae40e49a3fcab856bc2c462fe20"
   },
@@ -512,13 +512,14 @@
     }
   },
   "bonaventurecommentary": {
-    "summary": "Bonaventure's Commentary on the Sentences of Peter Lombard, as represented here only by Book II Distinctions 2 and 44 and Book III Distinctions 23–25 (2 of 4 books, each only very partially covered); this is not a summary of the whole work. In the covered portion, Bonaventure measures the angels' being by the aevum and places them in the empyrean for the sake of the order of the universe. He closes Book II by treating the origin of the power of sinning and the scope and limits of human dominion and obedience: coercive rule and servitude are consequences of the fall, Christians owe obedience to rulers short of sin, and religious obedience is bounded by the vow. In Book III he develops a full treatise on faith: a virtue rooted in the will's submission of the intellect to the highest Truth, infallible because it rests on divine foreknowledge, coexisting with but primary over rational science, articulated in the fourteen articles of the Apostles' Creed, always requiring at least implicit faith in the Mediator, and growing historically by explication and illumination. Across both portions he typically resolves disputes by distinguishing respects, honors the Lombard while marking where the Paris masters depart from him, and places the life of the intellect under faith, humility and love.",
+    "summary": "Bonaventure's Commentary on the Sentences of Peter Lombard, as represented here only by Book II Distinctions 2 and 44 and Book III Distinctions 23–25, and Book IV Distinction 13 (3 of 4 books, each only very partially covered); this is not a summary of the whole work. In the covered portion, Bonaventure measures the angels' being by the aevum and places them in the empyrean for the sake of the order of the universe. He closes Book II by treating the origin of the power of sinning and the scope and limits of human dominion and obedience: coercive rule and servitude are consequences of the fall, Christians owe obedience to rulers short of sin, and religious obedience is bounded by the vow. In Book III he develops a full treatise on faith: a virtue rooted in the will's submission of the intellect to the highest Truth, infallible because it rests on divine foreknowledge, coexisting with but primary over rational science, articulated in the fourteen articles of the Apostles' Creed, always requiring at least implicit faith in the Mediator, and growing historically by explication and illumination. In Book IV he rests the power to confect the Eucharist on priestly order and its character, and the fruit of the Mass on the minister's bond with the Church. Across these portions he typically resolves disputes by distinguishing respects, honors the Lombard while marking where the Paris masters depart from him, and places the life of the intellect under faith, humility and love.",
     "claims": [
       "Coercive dominion and servitude are consequences of the fall; obedience to rulers and prelates has limits.",
       "Faith is a virtue grounded in the will's submission of intellect to the highest Truth and rests infallibly on divine foreknowledge.",
       "Faith holds primacy over rational science of God.",
       "At least implicit faith in the Mediator was always necessary for salvation.",
-      "Finite spirits are in place because of the order of the universe, while God alone is within and outside all things."
+      "Finite spirits are in place because of the order of the universe, while God alone is within and outside all things.",
+      "Order, intention, words and matter suffice for the truth of the sacrament; its fruit depends on the minister's relation to the Church."
     ],
     "concepts": [
       "potentia peccandi",
@@ -531,19 +532,22 @@
       "fides Mediatoris",
       "profectus fidei",
       "aevum",
-      "angelic place"
+      "angelic place",
+      "power of consecrating",
+      "fruit of the Mass"
     ],
     "_metadata": {
       "level": "work",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bb-l2",
-        "bb-l3"
+        "bb-l3",
+        "bb-d1e22176"
       ],
       "partial": true,
-      "coverage": "2 of 4 direct children have interpretations",
+      "coverage": "3 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-23T04:47:20Z",
+      "generated_at": "2026-12-23T09:20:46Z",
       "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
     }
   },
@@ -786,6 +790,73 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-d1e24894": {
+    "summary": "On who can confect the Eucharist and who receives it. Every priest, even a heretic, and only a priest can confect, since the power rests on order and its perpetual character and not on holiness. But the Mass of those cut off from the Church bears no fruit, and a good priest's Mass is worth more in prayer and devotion, though not in substance. Christ is present under the species only while they can serve human eating, so not in a mouse, and more safely than certainly in the human stomach. The doubts add cases of conscience, the name of the Mass and the definition of a heretic.",
+    "claims": [
+      "Order, intention, words and matter suffice for the truth of the sacrament; its fruit depends on the minister's relation to the Church.",
+      "Only priests can confect, by authority and not by holiness.",
+      "All Masses are equal in substance but unequal in prayer and devotion.",
+      "Christ is present under the species only while they can serve human eating.",
+      "Obstinacy, not error alone, makes a heretic."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "truth of the sacrament",
+      "fruit of the Mass",
+      "priestly character",
+      "duration of the real presence",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d4e15010",
+        "bb-d4e15028",
+        "bb-d4e15037",
+        "bb-d4e15182",
+        "bb-d4e15289",
+        "bb-d4e15355",
+        "bb-d4e15427",
+        "bb-d4e15439",
+        "bb-d4e15519",
+        "bb-d4e15640"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:20:46Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-d1e22176": {
+    "summary": "Partial summary of Book IV, resting on distinction 13 alone; it says nothing of the other distinctions. On who can confect the Eucharist and who receives it. Every priest, even a heretic, and only a priest can confect, since the power rests on order and its perpetual character and not on holiness. But the Mass of those cut off from the Church bears no fruit, and a good priest's Mass is worth more in prayer and devotion, though not in substance. Christ is present under the species only while they can serve human eating, so not in a mouse, and more safely than certainly in the human stomach. The doubts add cases of conscience, the name of the Mass and the definition of a heretic.",
+    "claims": [
+      "Order, intention, words and matter suffice for the truth of the sacrament; its fruit depends on the minister's relation to the Church.",
+      "Only priests can confect, by authority and not by holiness.",
+      "All Masses are equal in substance but unequal in prayer and devotion.",
+      "Christ is present under the species only while they can serve human eating.",
+      "Obstinacy, not error alone, makes a heretic."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "truth of the sacrament",
+      "fruit of the Mass",
+      "priestly character",
+      "duration of the real presence",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-d1e24894"
+      ],
+      "partial": true,
+      "coverage": "1 of 51 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:20:46Z",
       "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
     }
   }
