@@ -1,0 +1,223 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:43:42Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-l2d2p1dubia.xml"
+  },
+  "bb-l2d2p1dubia": {
+    "summary": "Two doubts on the Lombard's text: how God founded the earth in the beginning, and how time and God's lordship began. The first is settled by two senses of 'earth', matter and element, and the second by distinguishing being made from, in and with time, and habitual from actual lordship.",
+    "claims": [
+      "The element earth is founded on its own stability, resting by its own power at the centre.",
+      "Time was created with time, not in or from time.",
+      "God's actual lordship began by a change in creatures and not in God."
+    ],
+    "concepts": [
+      "earth",
+      "natural place",
+      "beginning of time",
+      "divine lordship"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1dubia-Dd1e102",
+        "bb-l2d2p1dubia-Dd1e120"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-Dd1e102": {
+    "summary": "Asks how the earth was founded in the beginning and on what. Taken as formless matter it is the foundation of all forms; taken as the element it rests at the centre by its own God-given power, while expressions such as 'founded on the waters' follow how things appear to us.",
+    "claims": [
+      "Earth can mean formless matter or the element, and it was founded in either sense.",
+      "The earth rests by its own power at the centre."
+    ],
+    "concepts": [
+      "earth",
+      "formless matter",
+      "natural place",
+      "imagination"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1dubia-d1e107",
+        "bb-l2d2p1dubia-d1e110",
+        "bb-l2d2p1dubia-d1e113",
+        "bb-l2d2p1dubia-d1e116"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-d1e107": {
+    "summary": "First doubt on the Lombard's text, about 'Thou in the beginning, O Lord, didst found the earth'. It seems false on two counts: Scripture elsewhere says that the earth is hung rather than founded, and the earth was made on the third day, not in the beginning.",
+    "claims": [],
+    "concepts": [
+      "earth",
+      "foundation",
+      "Genesis",
+      "scriptural interpretation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-l2d2p1dubia-d1e110": {
+    "summary": "Adds the related question of what the earth is founded on: the Psalm says on the waters, but another text says on its own stability, and reason says that water is less heavy than earth and so by nature above it.",
+    "claims": [],
+    "concepts": [
+      "earth",
+      "water",
+      "order of the elements",
+      "gravity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-l2d2p1dubia-d1e113": {
+    "summary": "Resolves the doubt by two senses of 'earth'. As formless matter it was founded in the beginning, being the foundation of all forms and itself held up by God alone. As the element it is founded because it is stable, lies lowest and holds the place of a foundation at the centre, where by its God-given power it rests, and this is the true sense of its being founded on its own stability. That it is founded on the waters or hung by three fingers follows our imagination and the common view, the fingers being the three elements between it and the heaven.",
+    "claims": [
+      "Matter is the foundation of all forms and is sustained by God alone.",
+      "The earth is founded on its own stability, since by its own God-given power it seeks and rests at the centre.",
+      "To say that the earth is founded on the waters follows imagination and common opinion, not strict truth."
+    ],
+    "concepts": [
+      "earth",
+      "formless matter",
+      "centre",
+      "natural place",
+      "imagination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d2p1dubia-d1e107",
+        "bb-l2d2p1dubia-d1e110"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-d1e116": {
+    "summary": "Notes that 'beginning' changes with the sense of 'earth': matter was founded at the very start of the production of things, the element in the first works of the six days.",
+    "claims": [
+      "'In the beginning' means the first instant of production for matter, and the first works of the six days for the element earth."
+    ],
+    "concepts": [
+      "beginning",
+      "matter",
+      "element of earth",
+      "six days"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d2p1dubia-d1e113"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-Dd1e120": {
+    "summary": "Asks how time can have begun without beginning in time, and whether God began to be Lord. Time began with time; God has lordship as power from eternity and as actual rule from the existence of creatures, without any change in himself.",
+    "claims": [
+      "Time and the first creatures were made with time.",
+      "God became Lord in act by a change in creatures, not in himself."
+    ],
+    "concepts": [
+      "beginning of time",
+      "creation with time",
+      "divine lordship",
+      "relation"
+    ],
+    "_metadata": {
+      "level": "doubt",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1dubia-d1e125",
+        "bb-l2d2p1dubia-d1e128",
+        "bb-l2d2p1dubia-d1e134",
+        "bb-l2d2p1dubia-d1e137"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-d1e125": {
+    "summary": "Second doubt, on two statements in the text: that time did not begin in time, although whatever begins seems to begin in time or in eternity; and that God did not begin to be Lord from time, although he had a servant only from time.",
+    "claims": [],
+    "concepts": [
+      "beginning of time",
+      "eternity",
+      "divine lordship",
+      "creature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-l2d2p1dubia-d1e128": {
+    "summary": "Adds the related question whether God began to be Lord. It seems not, because lordship is the power to coerce subjects, which God always had; but it seems so, because correlatives are simultaneous and there was no servant from eternity.",
+    "claims": [],
+    "concepts": [
+      "divine lordship",
+      "relation",
+      "power",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-l2d2p1dubia-d1e134": {
+    "summary": "Resolves the first part by distinguishing, with Augustine, three prepositions: 'from' time implies order, 'in' time containment, 'with' time simultaneity. Only what time exceeds is made in or from time, so time and what was created at its beginning are created with time. As God is Lord of every created thing, he did not strictly begin to be Lord from or in time, though ordinary speech uses the words loosely.",
+    "claims": [
+      "Time and the things made at its beginning were created with time, not in or from it.",
+      "God did not, strictly speaking, begin to be Lord in time or from time."
+    ],
+    "concepts": [
+      "beginning of time",
+      "creation with time",
+      "containment",
+      "divine lordship",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d2p1dubia-d1e125"
+      ]
+    }
+  },
+  "bb-l2d2p1dubia-d1e137": {
+    "summary": "Resolves the related question by two senses of 'lord': as the power to coerce subjects it belongs to God from eternity, as actual rule over a servant it began. It began through no change in God but through a change in the correlative. The opening is defective, the verb 'coeperit' being missing.",
+    "claims": [
+      "God is Lord from eternity by his power, and began to be Lord as actually ruling.",
+      "The beginning of God's actual lordship involves a change in creatures, not in God."
+    ],
+    "concepts": [
+      "divine lordship",
+      "relation",
+      "divine immutability",
+      "power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d2p1dubia-d1e128"
+      ]
+    }
+  }
+}

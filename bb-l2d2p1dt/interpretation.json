@@ -1,0 +1,66 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:43:41Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-l2d2p1dt.xml"
+  },
+  "bb-l2d2p1dt": {
+    "summary": "Situates the distinction within Book 2, whose order follows the three kinds of creature, and divides the Lombard's text on the angels' creation into when they were created (this part) and where (the second part).",
+    "claims": [
+      "Book 2 treats in turn the spiritual, the corporeal and the composite creature."
+    ],
+    "concepts": [
+      "division of the text",
+      "creation of angels",
+      "time",
+      "place"
+    ],
+    "_metadata": {
+      "level": "division of the text",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1dt-d1e102",
+        "bb-l2d2p1dt-d1e105"
+      ]
+    }
+  },
+  "bb-l2d2p1dt-d1e102": {
+    "summary": "Places distinction 2 in the plan of Book 2: after creation in general the Master treats the production of things by kind, spiritual (from here), corporeal (from distinction 12) and composed of both, that is, human (from distinction 16). The part on angels first asks what they were made at their first creation, then what they became by turning away or turning to God (from distinction 5); the first of these asks when and where they were created, and then of what kind (from distinction 3).",
+    "claims": [
+      "The order of Book 2 follows a threefold difference among creatures: spiritual, corporeal, and composed of both."
+    ],
+    "concepts": [
+      "division of the text",
+      "creation",
+      "angels",
+      "spiritual creature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "bb-l2d2p1dt-d1e105": {
+    "summary": "Divides the Master's treatment of when and where angels were created, and then the 'when' section into four steps: a prologue stating his aim, a doubt about the duration, beginning or measure of the angelic condition, the determination and confirmation of the truth, and a conclusion that also settles the contrary authority.",
+    "claims": [],
+    "concepts": [
+      "division of the text",
+      "creation of angels",
+      "time",
+      "measure of duration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "bb-l2d2p1dt-d1e102"
+      ]
+    }
+  }
+}

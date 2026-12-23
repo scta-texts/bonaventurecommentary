@@ -1,0 +1,44 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:46:24Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935",
+    "generation_method": "hierarchical",
+    "source_file": "bb-l2d2p2a2prae.xml"
+  },
+  "bb-l2d2p2a2prae": {
+    "summary": "Lists the four questions of the article on angels in place: whether they are in a corporeal place, in how many at once, in what kind, and whether several can share one.",
+    "claims": [],
+    "concepts": [
+      "place of angels",
+      "corporeal place",
+      "point",
+      "primary place"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p2a2prae-d1e102"
+      ]
+    }
+  },
+  "bb-l2d2p2a2prae-d1e102": {
+    "summary": "Introduces the second article and its four questions: whether spiritual substances are in a corporeal place, whether an angel is in several places at once or only one, whether it is in a point-like or a composite place, and whether several angels can be together in the same primary place.",
+    "claims": [],
+    "concepts": [
+      "place of angels",
+      "corporeal place",
+      "point",
+      "primary place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

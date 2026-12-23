@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
     "generation_method": "hierarchical",
-    "scope": "Ancestor levels above the item for Book II Distinction 44 and Book III Distinctions 23-25 (including the articulus divisions of Book III), together with partial Book II, Book III and whole-work entries built from them.",
+    "scope": "Ancestor levels above the item for Book II Distinctions 2 and 44 and Book III Distinctions 23-25 (including their parts and articles), together with partial Book II, Book III and whole-work entries built from them.",
     "source_structure": "/scta-projectfiles/bb-projectdata.xml",
     "structure_commit": "bfc06dfd0afe8ae40e49a3fcab856bc2c462fe20"
   },
@@ -440,11 +440,12 @@
     }
   },
   "bb-l2": {
-    "summary": "Book II, as represented here by Distinction 44 only (1 of its 46 direct children), concerns creation and the fall; this summary covers only its final distinction and should not be read as a summary of the book. Distinction 44 closes the book with the origin of the power of sinning, which is from God as free choice but, as defectibility toward deformity, an impotence rooted in the creature's nothingness; with the origin and limits of human dominion, distinguishing authority to command (present in innocence) from coercive dominion and servitude (consequences and penalties of sin), within a state-relative account of natural law; and with the obligation to obey, binding Christians to secular rulers in what is not against God and religious to their prelates within the measure of the vow. Its doubts and epilogue list the eight positions in which the Paris masters do not follow the Lombard and close the book with a reflection on humility in the search for truth.",
+    "summary": "Book II, as represented here by Distinctions 2 and 44 only (2 of its 46 direct children), concerns creation and the fall; this should not be read as a summary of the book. Distinction 2 asks when and where the angels were created: their being is measured by the aevum, they began together with the empyrean, matter and time, and they are in place because of the order of the universe and not from need. Distinction 44 closes the book with the origin of the power of sinning, which is from God as free choice but, as defectibility toward deformity, an impotence rooted in the creature's nothingness; with the origin and limits of human dominion, distinguishing authority to command (present in innocence) from coercive dominion and servitude (consequences and penalties of sin), within a state-relative account of natural law; and with the obligation to obey, binding Christians to secular rulers in what is not against God and religious to their prelates within the measure of the vow. Its doubts and epilogue list the eight positions in which the Paris masters do not follow the Lombard and close the book with a reflection on humility in the search for truth.",
     "claims": [
       "The power of sinning is from God as a power but not as defectibility toward deformity.",
       "Coercive dominion and servitude belong to fallen nature as penalties of sin.",
-      "Christians must obey secular rulers in what is not against God; religious obedience is bounded by the vow."
+      "Christians must obey secular rulers in what is not against God; religious obedience is bounded by the vow.",
+      "Angels are in place as contained, because of the order of the universe, and their being is measured by the aevum."
     ],
     "concepts": [
       "potentia peccandi",
@@ -452,21 +453,23 @@
       "servitus",
       "ius naturale secundum status",
       "obedientia",
-      "articuli in quibus Magister non tenetur"
+      "articuli in quibus Magister non tenetur",
+      "aevum",
+      "empyrean heaven",
+      "angelic place"
     ],
     "_metadata": {
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "bb-l2d2",
         "bb-l2d44"
       ],
       "partial": true,
-      "coverage": "1 of 46 direct children have interpretations",
-      "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-ancestors-v1",
-      "generated_at": "2026-10-11T14:19:57Z",
-      "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
-      "source_structure": "scta-projectfiles/bb-projectdata.xml"
+      "coverage": "2 of 46 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
     }
   },
   "bb-l3": {
@@ -509,12 +512,13 @@
     }
   },
   "bonaventurecommentary": {
-    "summary": "Bonaventure's Commentary on the Sentences of Peter Lombard, as represented here only by Book II Distinction 44 and Book III Distinctions 23–25 (2 of 4 books, each only very partially covered); this is not a summary of the whole work. In the covered portion, Bonaventure closes Book II by treating the origin of the power of sinning and the scope and limits of human dominion and obedience: coercive rule and servitude are consequences of the fall, Christians owe obedience to rulers short of sin, and religious obedience is bounded by the vow. In Book III he develops a full treatise on faith: a virtue rooted in the will's submission of the intellect to the highest Truth, infallible because it rests on divine foreknowledge, coexisting with but primary over rational science, articulated in the fourteen articles of the Apostles' Creed, always requiring at least implicit faith in the Mediator, and growing historically by explication and illumination. Across both portions he typically resolves disputes by distinguishing respects, honors the Lombard while marking where the Paris masters depart from him, and places the life of the intellect under faith, humility and love.",
+    "summary": "Bonaventure's Commentary on the Sentences of Peter Lombard, as represented here only by Book II Distinctions 2 and 44 and Book III Distinctions 23–25 (2 of 4 books, each only very partially covered); this is not a summary of the whole work. In the covered portion, Bonaventure measures the angels' being by the aevum and places them in the empyrean for the sake of the order of the universe. He closes Book II by treating the origin of the power of sinning and the scope and limits of human dominion and obedience: coercive rule and servitude are consequences of the fall, Christians owe obedience to rulers short of sin, and religious obedience is bounded by the vow. In Book III he develops a full treatise on faith: a virtue rooted in the will's submission of the intellect to the highest Truth, infallible because it rests on divine foreknowledge, coexisting with but primary over rational science, articulated in the fourteen articles of the Apostles' Creed, always requiring at least implicit faith in the Mediator, and growing historically by explication and illumination. Across both portions he typically resolves disputes by distinguishing respects, honors the Lombard while marking where the Paris masters depart from him, and places the life of the intellect under faith, humility and love.",
     "claims": [
       "Coercive dominion and servitude are consequences of the fall; obedience to rulers and prelates has limits.",
       "Faith is a virtue grounded in the will's submission of intellect to the highest Truth and rests infallibly on divine foreknowledge.",
       "Faith holds primacy over rational science of God.",
-      "At least implicit faith in the Mediator was always necessary for salvation."
+      "At least implicit faith in the Mediator was always necessary for salvation.",
+      "Finite spirits are in place because of the order of the universe, while God alone is within and outside all things."
     ],
     "concepts": [
       "potentia peccandi",
@@ -525,7 +529,9 @@
       "fides et scientia",
       "articuli fidei",
       "fides Mediatoris",
-      "profectus fidei"
+      "profectus fidei",
+      "aevum",
+      "angelic place"
     ],
     "_metadata": {
       "level": "work",
@@ -535,12 +541,252 @@
         "bb-l3"
       ],
       "partial": true,
-      "coverage": "2 of 4 direct children have interpretations; all of those used are themselves partial",
-      "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-ancestors-v1",
-      "generated_at": "2026-10-11T14:19:57Z",
-      "source_commit": "e70e45cfdbd78367f15fd241eeee5196cbd6504d",
-      "source_structure": "scta-projectfiles/bb-projectdata.xml"
+      "coverage": "2 of 4 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p1a1": {
+    "summary": "On the measure of spiritual beings in itself. Their unchangeable being is measured by the aevum, which differs from time. There are as many aeva as aeviternal beings, and the aevum has succession without variation or renewal.",
+    "claims": [
+      "The now of the aevum stands and the now of time flows, so they aren't the same.",
+      "Time is one because it follows matter; the aevum follows form and is one only as a universal is.",
+      "Creatures have their being at once but not its whole continuation, which God alone, as pure act, possesses at once."
+    ],
+    "concepts": [
+      "aevum",
+      "time",
+      "measure of duration",
+      "succession",
+      "matter and form"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1a1q1",
+        "bb-l2d2p1a1q2",
+        "bb-l2d2p1a1q3"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p1a2": {
+    "summary": "Compares the aevum with time. Their order depends on which of four senses of time is meant, and between the aevum and the time regulated by the heavens lies the saeculum. Spirits and bodies were created together, along with the empyrean and time.",
+    "claims": [
+      "Neither the aevum nor time causes the other; God produces both.",
+      "The saeculum measured the first three days and will measure hell after the judgement.",
+      "The empyrean was made with the angels because they could have an order of existence only within something containing them."
+    ],
+    "concepts": [
+      "aevum",
+      "senses of time",
+      "saeculum",
+      "simultaneous creation",
+      "angelic place"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1a2prae",
+        "bb-l2d2p1a2q1",
+        "bb-l2d2p1a2q2",
+        "bb-l2d2p1a2q3"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p1tq": {
+    "summary": "The questions on the measure of angelic being, first in itself and then compared with the measure of bodies. Angels have a measure of their own, the aevum, multiplied with them and successive without change, yet they began together with the corporeal world.",
+    "claims": [
+      "The unchangeable being of angels is measured by the aevum, and their affections by time.",
+      "The aevum has before and after without variation.",
+      "Angels, the empyrean, matter and time were created first and together."
+    ],
+    "concepts": [
+      "aevum",
+      "time",
+      "succession",
+      "simultaneous creation"
+    ],
+    "_metadata": {
+      "level": "section",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1tqprae",
+        "bb-l2d2p1a1",
+        "bb-l2d2p1a2"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p1": {
+    "summary": "On when the angels were created and what measures their duration. After dividing the text, Bonaventure treats the aevum and its relation to time, and then resolves doubts about the founding of the earth, the beginning of time and God's lordship.",
+    "claims": [
+      "Angelic being has its own measure, the aevum.",
+      "Spirits and bodies began to exist together.",
+      "Time was created with time, not in or from time."
+    ],
+    "concepts": [
+      "creation of angels",
+      "aevum",
+      "time",
+      "beginning of time"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1dt",
+        "bb-l2d2p1tq",
+        "bb-l2d2p1dubia"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p2a1": {
+    "summary": "On the empyrean in itself. It exists, and is uniform, immobile and perfectly luminous, above all because it is the dwelling of the blessed. As the first and greatest body it contains all others and has some influence on them, though a special influence on human bodies can be neither proved nor refuted.",
+    "claims": [
+      "The empyrean is still because God gives rest to the place of those who are at rest.",
+      "The empyrean places all bodies by surrounding and containing them.",
+      "Neither authority nor reason settles whether it acts specially on human bodies."
+    ],
+    "concepts": [
+      "empyrean heaven",
+      "place of the blessed",
+      "immobility",
+      "influence of the heavens",
+      "containment"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p2a1q1",
+        "bb-l2d2p2a1q2"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p2a2": {
+    "summary": "On angels in place. The empyrean contains angels without measuring or conserving them. Each is in one divisible place only, whole in the whole and in every part, and no two share the same primary place. The basis throughout is the finitude of angels and the order of the universe, not any need of place.",
+    "claims": [
+      "Place contains, measures and conserves, but angels are in corporeal place only as contained.",
+      "An angel is in one place at a time, whole in every part of it, whereas God is whole everywhere.",
+      "A point is not a place, and there is a largest but no smallest place for an angel.",
+      "The order of the universe, not the nature of angels, prevents two from sharing a place."
+    ],
+    "concepts": [
+      "angelic place",
+      "containment",
+      "order of the universe",
+      "whole in every part",
+      "limitation"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p2a2prae",
+        "bb-l2d2p2a2q1",
+        "bb-l2d2p2a2q2",
+        "bb-l2d2p2a2q3",
+        "bb-l2d2p2a2q4"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p2tq": {
+    "summary": "The questions on the place of the angels' creation: first the nature and influence of the empyrean, then how it places angels. The empyrean is the outermost body and contains all creatures, and finite spirits are within it for the sake of the order of the universe.",
+    "claims": [
+      "The empyrean is the dwelling of the blessed, and its properties follow from this.",
+      "Angels are in the empyrean as contained, not as measured or conserved.",
+      "Each angel has its own single primary place."
+    ],
+    "concepts": [
+      "empyrean heaven",
+      "angelic place",
+      "containment",
+      "order of the universe"
+    ],
+    "_metadata": {
+      "level": "section",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p2tqprae",
+        "bb-l2d2p2a1",
+        "bb-l2d2p2a2"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2p2": {
+    "summary": "On where the angels were created, namely the empyrean. Bonaventure treats that heaven and the angels' presence in it, then resolves doubts about praise in heaven and the heaven to which Lucifer aspired, which is God's own height.",
+    "claims": [
+      "The angels were created in the empyrean heaven, which contains them.",
+      "Angels are in place because of the order of the universe, not from need.",
+      "Beyond the empyrean is only God, higher in dignity and immensity and not in position."
+    ],
+    "concepts": [
+      "empyrean heaven",
+      "angelic place",
+      "divine immensity",
+      "the blessed"
+    ],
+    "_metadata": {
+      "level": "part",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p2dt",
+        "bb-l2d2p2tq",
+        "bb-l2d2p2dubia"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
+    }
+  },
+  "bb-l2d2": {
+    "summary": "On when and where the angels were created. Their being is measured by the aevum, which has succession without change, and they began together with the empyrean, matter and time. They are in the empyrean as finite beings contained in one ordered universe, each whole in a single place.",
+    "claims": [
+      "Corporeal place contains angels without measuring them; the aevum measures their being.",
+      "Angels were created together with the empyrean, matter and time.",
+      "Finite spirits are in place because of the order of the universe.",
+      "God alone is within all things and outside all things."
+    ],
+    "concepts": [
+      "aevum",
+      "empyrean heaven",
+      "angelic place",
+      "order of the universe",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bb-l2d2p1",
+        "bb-l2d2p2"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:47:20Z",
+      "source_commit": "ddb7325176f452e59e91a97314b82b065a3dc935"
     }
   }
 }
